@@ -1,0 +1,62 @@
+Welcome to pkaura's idea wiki - The good, The bad and sometimes the most ridiculous!
+
+## The ridiculous ones
+* InstaBanku - Access Banku's cuteness and topness on the go, and trouble others
+* ThulluApp - Kilsaofy others
+* [NotRelevantNow]MakeYourOwnYo
+* Comebacks for dummies - A guide for people who are bullied to craft comebacks
+* Send joke sms on call busy - SMS's not relevant anymore
+* [NotRelevantNow]Collect running bibs (ADHM)
+* IOwnThis - Instagram for geeks to show of their gadgets
+
+## The GOOD!
+* WeWantThis - Reverse kick starter, people come together and say that they want, community volunteers and gets things built, can work for closing opensource bugs, developing new features.
+* RevereAuction for restaurants/Eating places - You tell your budget, Eateries say what they can offer.
+* Fitness based group rewards (Probably powered by blockchain smart contracts and PayTM). Eg: Friends decide to give Rs 1000 to the person with maximum Running mileage during the week.
+* Analyze my Phone data - API for getting call and SMS info from your phone and giving insights - Whom do you call most etc.
+* DialMonk clone - Call/SMS from your computer. Can SMS/Call be done via email, Get a callback when you click a link in gmail.
+* KnowThyself - Dashboard, fitness tracker, sent emails, sent slack messages, calls - like exist.io,Gyroscope. Basically a ME_API you can send me messages get to know about myself etc. 
+* SellMyData - Sell my txn history digital, Basically a marketplace for collecting data. Allow people to sell data for a reward (Data may be aggregated or not, anonymous or not)
+* New Tab/New Swipe to discover stuff - Books in Chrome tab, movies in chrome tab, startups in chrome tab.
+* TagAlong - Group buying in the physical world in realtime.
+* Wemote.ly control camera of another person - like Be my eyes
+* Get a list of all Remote jobs for yourself for $10 | Post job listing at all job forums
+* API for geek jokes
+* NicheJobForum - OldGeekjobs - MarketingJobs, BlockchainJobs
+* Free POS for pharmacy and stores - Collect info tell which medicine where.
+* Group phone directory - Android for Companies
+* Dial someone without knowing there phone number. Basically an SDK - Allow person to dial from App only.
+* Teleconference API - SabseBolo ++
+* Disposable numbers - Burner App for listing on Quikr etc and choose contact hours, block numbers etc
+* HateIVRS (Customer care number collection) - Flow directly to customer success person
+* access2excess - Get Access capacity for restaurants and Cinema halls
+* RealEsatate app for Projects - RERA compliance progress
+* Outsourced Sales for SaaS
+* Watchmen data collection
+* Shared real estate | Get your product into stores easily |  
+* Contract manufacturing as a service | Cont
+* How to use Bank API's - RBL | Yes Bank
+* API to physical world - Postmates/Lob - Photos/Postcard and hand written letters
+* ParkingPass Delhi - Parking info and Pass
+* Anyflix - What to watch based on time and genre
+* Give retailer the opportunity to make money - Phone recharges, remittances
+* Notifications App, Fixed header app, Chrome extension - Statxtension
+* 2%DOC - Every doctor gives 2% of their time on network and answer patient queries
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
