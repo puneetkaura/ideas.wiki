@@ -42,6 +42,9 @@ Welcome to pkaura's idea wiki - The good, The bad and sometimes the most ridicul
 * Give retailer the opportunity to make money - Phone recharges, remittances
 * Notifications App, Fixed header app, Chrome extension - Statxtension
 * 2%DOC - Every doctor gives 2% of their time on network and answer patient queries
+* Loan - Where how and generate the lead. Ixigo for loans
+* OnDemand Sales - like Ebiz, give these ambitious 
+* Training - Sales for remote staff followed by a test
 
 
 
