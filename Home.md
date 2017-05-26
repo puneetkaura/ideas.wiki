@@ -16,7 +16,7 @@ Welcome to pkaura's idea wiki - The good, The bad and sometimes the most ridicul
 * Analyze my Phone data - API for getting call and SMS info from your phone and giving insights - Whom do you call most etc.
 * DialMonk clone - Call/SMS from your computer. Can SMS/Call be done via email, Get a callback when you click a link in gmail.
 * KnowThyself - Dashboard, fitness tracker, sent emails, sent slack messages, calls - like exist.io,Gyroscope. Basically a ME_API you can send me messages get to know about myself etc. 
-* SellMyData - Sell my txn history digital, Basically a marketplace for collecting data. Allow people to sell data for a reward (Data may be aggregated or not, anonymous or not)
+* SellMyData - Sell my txn history digital, Basically a marketplace for collecting data. Allow people to sell data for a reward (Data may be aggregated or not, anonymous or not). Datacoup and Data wallet
 * New Tab/New Swipe to discover stuff - Books in Chrome tab, movies in chrome tab, startups in chrome tab.
 * TagAlong - Group buying in the physical world in realtime.
 * Wemote.ly control camera of another person - like Be my eyes
@@ -36,15 +36,27 @@ Welcome to pkaura's idea wiki - The good, The bad and sometimes the most ridicul
 * Shared real estate | Get your product into stores easily |  
 * Contract manufacturing as a service | Cont
 * How to use Bank API's - RBL | Yes Bank
-* API to physical world - Postmates/Lob - Photos/Postcard and hand written letters
+* API to physical world - Postmates/Lob - Photos/Postcard and hand written letters, Photography API, Police verification API, Aadhar verification as a service. Booking.com how are they sending
 * ParkingPass Delhi - Parking info and Pass
 * Anyflix - What to watch based on time and genre
 * Give retailer the opportunity to make money - Phone recharges, remittances
 * Notifications App, Fixed header app, Chrome extension - Statxtension
 * 2%DOC - Every doctor gives 2% of their time on network and answer patient queries
-* Loan - Where how and generate the lead. Ixigo for loans
+* Loan - Where how and generate the lead. Ixigo for loans, like in Singapore
 * OnDemand Sales - like Ebiz, give these ambitious 
 * Training - Sales for remote staff followed by a test
+* Control who can contact me - An app where phone number or email is never shared, you can connect to the business till you want. Connect can be time-bound, location bound etc.
+* Sell my data - DataCoup, DataWallet - businesses pay to access your data.
+* Gift cards API - https://merchant.egiftify.com/, pine-giftm Vauchar - Generate gift cards on demand using API - Say send Vouchers of Rs 100 to every 5th user etc
+* Semantic3 | NetKart - Products as a service, Bring Semantic3 to India
+* Corporate rewards for companies - netmeds.ecorpgifts.com - special offers from other companies
+* Girlfriend SMS - http://thoughtcatalog.com/kris-miller/2017/05/19-texts-that-are-way-cuter-than-just-good-morning/
+* SMS server from your own phone
+* Discourse for SME - Logistics | Storage | Working Capital |
+* Lal Path and Thyrocare and SRL SDK
+* Change Email signatures - Google apps | HR 
+* 
+
 
 
 
