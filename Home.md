@@ -47,7 +47,7 @@ Welcome to pkaura's idea wiki - The good, The bad and sometimes the most ridicul
 * Training - Sales for remote staff followed by a test
 * Control who can contact me - An app where phone number or email is never shared, you can connect to the business till you want. Connect can be time-bound, location bound etc.
 * Sell my data - DataCoup, DataWallet - businesses pay to access your data.
-* Gift cards API - https://merchant.egiftify.com/, pine-giftm Vauchar - Generate gift cards on demand using API - Say send Vouchers of Rs 100 to every 5th user etc
+* Gift cards API - https://merchant.egiftify.com/, https://pinegift.in/, Vauchar - Generate gift cards on demand using API - Say send Vouchers of Rs 100 to every 5th user etc
 * Semantic3 | NetKart - Products as a service, Bring Semantic3 to India
 * Corporate rewards for companies - netmeds.ecorpgifts.com - special offers from other companies
 * Girlfriend SMS - http://thoughtcatalog.com/kris-miller/2017/05/19-texts-that-are-way-cuter-than-just-good-morning/
