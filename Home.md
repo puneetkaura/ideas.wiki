@@ -57,6 +57,7 @@ Welcome to pkaura's idea wiki - The good, The bad and sometimes the most ridicul
 * Change Email signatures - Google apps | HR 
 * App for Pushpanjali Enclave 
 * Better Fundoo data
+* Show sample in any city | One company which can show samples in many cities. Shoes, candle, chairs etc.
 * Projects today | Better database
 
 
