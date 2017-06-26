@@ -52,14 +52,16 @@ Welcome to pkaura's idea wiki - The good, The bad and sometimes the most ridicul
 * Corporate rewards for companies - netmeds.ecorpgifts.com - special offers from other companies
 * Girlfriend SMS - http://thoughtcatalog.com/kris-miller/2017/05/19-texts-that-are-way-cuter-than-just-good-morning/
 * SMS server from your own phone
-* Discourse for SME - Logistics | Storage | Working Capital |
+* Discourse for SME - Logistics | Storage | Working Capital | Legal | GST workforce on demand
 * Lal Path and Thyrocare and SRL SDK
 * Change Email signatures - Google apps | HR 
 * App for Pushpanjali Enclave 
 * Better Fundoo data
 * Show sample in any city | One company which can show samples in many cities. Shoes, candle, chairs etc.
-* Projects today | Better database
-
+* Programmable Bank account and Credit card | Final or teller.io -- PSD2 banking, https://truelayer.com/
+* Combine API from manyplayers into a single API : AfterShip
+* GST Workforce on demand - How will this shape up
+ 
 
 
 
