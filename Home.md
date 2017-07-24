@@ -61,6 +61,8 @@ Welcome to pkaura's idea wiki - The good, The bad and sometimes the most ridicul
 * Programmable Bank account and Credit card | Final or teller.io -- PSD2 banking, https://truelayer.com/
 * Combine API from manyplayers into a single API : AfterShip
 * GST Workforce on demand - How will this shape up
+* InstantTest and Rank - For coaching classes
+* AdhaarVerify and PAN Verify and DL Verify and GST verify
  
 
 
