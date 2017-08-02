@@ -65,8 +65,8 @@ Welcome to pkaura's idea wiki - The good, The bad and sometimes the most ridicul
 * AdhaarVerify and PAN Verify and DL Verify and GST verify
 * Escrow account which is programmable - Block money, release in parts, 
 * Spacefi like website page for having co working spaces.
-* Give 10 days of working capital.
-
+* 15 days working capital - For shoes dealers 
+* Call pair - Share a number tie it to outgoing and incoming numbers. Lead passing.
 
 
 
