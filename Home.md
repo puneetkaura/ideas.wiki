@@ -55,18 +55,22 @@ Welcome to pkaura's idea wiki - The good, The bad and sometimes the most ridicul
 * Discourse for SME - Logistics | Storage | Working Capital | Legal | GST workforce on demand
 * Lal Path and Thyrocare and SRL SDK
 * Change Email signatures - Google apps | HR 
-* App for Pushpanjali Enclave | Industrial Area
+* App for Pushpanjali Enclave | Industrial Area | Transporters Directory Logistics
 * Better Fundoo data | Check dataguru
 * Show sample in any city | One company which can show samples in many cities. Shoes, candle, chairs etc.
 * Programmable Bank account and Credit card | Final or teller.io -- PSD2 banking, https://truelayer.com/, Open
 * Combine API from manyplayers into a single API : AfterShip
 * GST Workforce on demand - How will this shape up ? So far no idea
 * InstantTest and Rank - For coaching classes
-* AdhaarVerify and PAN Verify and DL Verify and GST verify
+* AdhaarVerify |PAN Verify | DL Verify | GST verify API's
 * Escrow account which is programmable - Block money, release in parts, 
 * Spacefi like website page for having co working spaces.
 * 15 days working capital - For shoes dealers 
 * Call pair - Share a number tie it to outgoing and incoming numbers. Lead passing.
+* SampleStore - Suggested by a friend, samples of raw materials for industry to experiment with.
+* OneStop Logistics shop - I want to sent something from here to x, how do I do it.
+* Apps for Reliance JioPhone
+
 
 
 
