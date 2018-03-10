@@ -11,7 +11,7 @@ Welcome to pkaura's idea wiki - The good, The bad and sometimes the most ridicul
 
 ## The GOOD!
 * WeWantThis - Reverse kick starter, people come together and say that they want, community volunteers and gets things built, can work for closing opensource bugs, developing new features.
-* RevereAuction for restaurants/Eating places - You tell your budget, Eateries say what they can offer.
+* Reverse auction for restaurants/Eating places - You tell your budget, Eateries say what they can offer.
 * Fitness based group rewards (Probably powered by blockchain smart contracts and PayTM). Eg: Friends decide to give Rs 1000 to the person with maximum Running mileage during the week.
 * Analyze my Phone data - API for getting call and SMS info from your phone and giving insights - Whom do you call most etc.
 * DialMonk clone - Call/SMS from your computer. Can SMS/Call be done via email, Get a callback when you click a link in gmail.
@@ -39,14 +39,14 @@ Welcome to pkaura's idea wiki - The good, The bad and sometimes the most ridicul
 * API to physical world - Postmates/Lob - Photos/Postcard and hand written letters, Photography API, Police verification API, Aadhar verification as a service. Booking.com how are they sending
 * ParkingPass Delhi - Parking info and Pass
 * Anyflix - What to watch based on time and genre
-* Give retailer the opportunity to make money - Phone recharges, remittances
+* Give retailer the opportunity to make money - Phone recharges, remittances --> Already happening. One thing that retailer can do is lead collection --> Convert footfalls --> business.
 * Notifications App, Fixed header app, Chrome extension - Statxtension
-* 2%DOC - Every doctor gives 2% of their time on network and answer patient queries
-* Loan - Where how and generate the lead. Ixigo for loans, like in Singapore
-* OnDemand Sales - like Ebiz, give these ambitious 
+* 2%DOC - Every doctor gives 2% of their time on network and answer patient queries.
+* Loan - Where how and generate the lead. Ixigo for loans, like in Singapore.
+* OnDemand Sales - like Ebiz, give ambitious young Indians things to sell using smartphone. Train them using smartphones.
 * Training - Sales for remote staff followed by a test
 * Control who can contact me - An app where phone number or email is never shared, you can connect to the business till you want. Connect can be time-bound, location bound etc.
-* Sell my data - DataCoup, DataWallet - businesses pay to access your data.
+* Sell my data - DataCoup, DataWallet - businesses pay to access your data. Blockchain implementation better here.
 * Gift cards API - https://merchant.egiftify.com/, https://pinegift.in/, Vauchar - Generate gift cards on demand using API - Say send Vouchers of Rs 100 to every 5th user etc
 * Semantic3 | NetKart - Products as a service, Bring Semantic3 to India
 * Corporate rewards for companies - netmeds.ecorpgifts.com - special offers from other companies
@@ -54,23 +54,25 @@ Welcome to pkaura's idea wiki - The good, The bad and sometimes the most ridicul
 * SMS server from your own phone
 * Discourse for SME - Logistics | Storage | Working Capital | Legal | GST workforce on demand
 * Lal Path and Thyrocare and SRL SDK
-* Change Email signatures - Google apps | HR 
+* Change Email signatures - for Google apps | HR 
 * App for Pushpanjali Enclave | Industrial Area | Transporters Directory Logistics
 * Better Fundoo data | Check dataguru
 * Show sample in any city | One company which can show samples in many cities. Shoes, candle, chairs etc.
 * Programmable Bank account and Credit card | Final or teller.io -- PSD2 banking, https://truelayer.com/, Open
 * Combine API from manyplayers into a single API : AfterShip
-* GST Workforce on demand - How will this shape up ? So far no idea
+* Workforce/Runners on demand in small Indian towns - Eliminate need of small mfg salesman traveling.
 * InstantTest and Rank - For coaching classes
-* AdhaarVerify |PAN Verify | DL Verify | GST verify API's
-* Escrow account which is programmable - Block money, release in parts, 
+* AdhaarVerify |PAN Verify | DL Verify | GST verify API's --> One API for India Stack
+* Escrow account which is programmable - Block money, release in parts - Blockchain implementation
 * Spacefi like website page for having co working spaces.
-* 15 days working capital - For shoes dealers 
 * Call pair - Share a number tie it to outgoing and incoming numbers. Lead passing.
 * SampleStore - Suggested by a friend, samples of raw materials for industry to experiment with.
-* OneStop Logistics shop - I want to sent something from here to x, how do I do it.
-* Apps for Reliance JioPhone
-
+* OneStop Logistics shop - I want to sent something from here to x, how do I do it, via Road/Air/Train.
+* [NotRelevantNow] Apps for Reliance JioPhone - Jio is moving from KaiOS --> Android 
+* HyperAccel - One app to all (Indian) Accelerators (With maybe an API like traction API) -- A better F6S.
+* ID-API - API for your basic info to be used in various places on the web.
+* Create your own bid site --> WeWork to auction coworking space for 3  months --> Bid by paying a token. Basically, shopify for bidding. Roll your own bidding. Bid can be placed by paying a small amount, if redacted then amount is confiscated.
+* India's mall has huge footfalls --> Many brands want to target this --> what can be done. Is there a website to check the branding options available in various malls or places of High footfalls (Co-Working spaces, Malls, Cafes like Starbucks).
 
 
 
