@@ -3,7 +3,7 @@ Welcome to pkaura's idea wiki - The good, The bad and sometimes the most ridicul
 ## The ridiculous ones
 * InstaBanku - Access Banku's cuteness and topness on the go, and trouble others
 * ThulluApp - Kilsaofy others
-* **[NotRelevantNow]**MakeYourOwnYo | MakeyourownEthan
+* **[NotRelevantNow]** MakeYourOwnYo | MakeyourownEthan
 * Comebacks for dummies - A guide for people who are bullied to craft comebacks
 * Send joke sms on call busy - SMS's not relevant anymore
 * **[NotRelevantNow]**Collect running bibs (ADHM)
